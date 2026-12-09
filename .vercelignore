@@ -27,3 +27,4 @@ api/tempmail/inbox.js
 api/tempmail/new.js
 api/tools/screenshot.js
 api/tools/translate.js
+api/[...path].js
