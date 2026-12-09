@@ -85,13 +85,78 @@ footer a{color:var(--cyan);text-decoration:none}
 <p class="desc">Random cat image.</p>
 <a class="try" href="/api/random/cat" target="_blank">Try it</a></div>
 
+<h2>Downloader</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/d/tiktok?url=</code></h3>
+<p class="desc">Download TikTok video without watermark — video, HD, music, cover, stats.</p>
+<a class="try" href="/api/d/tiktok?url=https://www.tiktok.com/@tiktok/video/7106594312292453675" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/d/twitter?url=</code></h3>
+<p class="desc">Download Twitter/X post media — text, author, photos and videos.</p>
+<a class="try" href="/api/d/twitter?url=https://x.com/jack/status/20" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/d/spotify?url=</code></h3>
+<p class="desc">Spotify track/album metadata and embed player.</p>
+<a class="try" href="/api/d/spotify?url=https://open.spotify.com/track/4uLU6hMCjMI75M1A2tKUQC" target="_blank">Try it</a></div>
+<h2>Canvas / Maker</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/canvas/welcome?name=&amp;group=</code></h3>
+<p class="desc">Welcome card image (SVG) for groups and bots.</p>
+<a class="try" href="/api/canvas/welcome?name=Hassnain%20Ali&amp;group=Dark%20Tech%20Zone" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/canvas/profile?name=&amp;bio=</code></h3>
+<p class="desc">Profile card image (SVG).</p>
+<a class="try" href="/api/canvas/profile?name=Dark%20Tech%20Zone&amp;bio=Learn.%20Build.%20Secure." target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/canvas/quote?text=&amp;author=</code></h3>
+<p class="desc">Quote card image (SVG).</p>
+<a class="try" href="/api/canvas/quote?text=Learn.%20Build.%20Secure.&amp;author=Dark%20Tech%20Zone" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/maker/textpro?text=&amp;style=neon</code></h3>
+<p class="desc">Glowing text effect image. Styles: neon, fire, gold, pink, green.</p>
+<a class="try" href="/api/maker/textpro?text=DARK%20TECH%20ZONE&amp;style=neon" target="_blank">Try it</a></div>
+<h2>Games</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/games/trivia?amount=1</code></h3>
+<p class="desc">Random trivia questions with answers (max 10).</p>
+<a class="try" href="/api/games/trivia?amount=3" target="_blank">Try it</a></div>
+<h2>Info</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/info/weather?city=karachi</code></h3>
+<p class="desc">Live weather for any city — temperature, humidity, wind, forecast.</p>
+<a class="try" href="/api/info/weather?city=karachi" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/info/prayer?city=karachi&amp;country=pakistan</code></h3>
+<p class="desc">Prayer times with Hijri date for any city.</p>
+<a class="try" href="/api/info/prayer?city=karachi" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/info/currency?from=USD&amp;to=PKR&amp;amount=1</code></h3>
+<p class="desc">Currency converter with live rates.</p>
+<a class="try" href="/api/info/currency?from=USD&amp;to=PKR&amp;amount=10" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/info/ip?ip=8.8.8.8</code></h3>
+<p class="desc">IP address location, ISP and timezone info.</p>
+<a class="try" href="/api/info/ip?ip=8.8.8.8" target="_blank">Try it</a></div>
+<h2>Public Profile</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/stalk/github?username=</code></h3>
+<p class="desc">Public GitHub profile — avatar, repos, followers.</p>
+<a class="try" href="/api/stalk/github?username=darktechzone2-cyber" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/stalk/roblox?username=</code></h3>
+<p class="desc">Public Roblox profile — display name, followers, created date.</p>
+<a class="try" href="/api/stalk/roblox?username=builderman" target="_blank">Try it</a></div>
+<h2>Anime / News</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/anime/search?q=naruto</code></h3>
+<p class="desc">Search anime — score, episodes, synopsis, poster.</p>
+<a class="try" href="/api/anime/search?q=naruto" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/news/latest?source=dawn</code></h3>
+<p class="desc">Latest news headlines. Sources: dawn, bbcurdu, bbc.</p>
+<a class="try" href="/api/news/latest?source=dawn" target="_blank">Try it</a></div>
+<h2>Random</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/random/joke</code></h3>
+<p class="desc">Random safe joke.</p>
+<a class="try" href="/api/random/joke" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/random/fact</code></h3>
+<p class="desc">Random interesting fact.</p>
+<a class="try" href="/api/random/fact" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/random/quran</code></h3>
+<p class="desc">Random Quran ayah with English and Urdu translation.</p>
+<a class="try" href="/api/random/quran" target="_blank">Try it</a></div>
+
 <h2>System</h2>
 <div class="card"><h3><span class="method">GET</span><code>/api/health</code></h3>
 <p class="desc">API status check.</p>
 <a class="try" href="/api/health" target="_blank">Try it</a></div>
 
 <footer>
-<p>DTZ API v1.0.0 — Built by <a href="https://darktechzon.site">Dark Tech Zone</a> · <a href="https://t.me/DarkTechZone2">Telegram</a></p>
+<p>DTZ API v2.0.0 — Built by <a href="https://darktechzon.site">Dark Tech Zone</a> · <a href="https://t.me/DarkTechZone2">Telegram</a></p>
 <p>Free for everyone. Please do not abuse the service.</p>
 </footer>
 </div>
