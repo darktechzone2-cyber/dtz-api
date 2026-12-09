@@ -1,0 +1,7 @@
+{
+  "name": "dtz-api",
+  "version": "1.0.0",
+  "description": "DTZ API - free public API by Dark Tech Zone. No API key required.",
+  "private": true,
+  "engines": { "node": ">=18" }
+}

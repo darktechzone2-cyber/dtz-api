@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DTZ API — Free Public API by Dark Tech Zone | No API Key</title>
+<meta name="description" content="DTZ API is a free public REST API by Dark Tech Zone. AI chat, temp mail, YouTube search, translate, country info, screenshot and more. No API key, no signup.">
+<meta property="og:title" content="DTZ API — Free Public API by Dark Tech Zone">
+<meta property="og:description" content="Free REST API endpoints for developers and bot makers. No API key required.">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/darktechzone2-cyber/dark-zone-md-pair@main/dtz-official-logo.jpg">
+<link rel="icon" href="https://cdn.jsdelivr.net/gh/darktechzone2-cyber/dark-zone-md-pair@main/dtz-official-logo.jpg">
+<style>
+:root{--bg:#070b14;--card:#0d1424;--border:#1c2740;--text:#e8eefc;--muted:#93a3c4;--cyan:#00e5ff;--pink:#ff2e88;--green:#2ee66b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--text);font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.6}
+.wrap{max-width:960px;margin:0 auto;padding:24px 18px 60px}
+header{text-align:center;padding:44px 0 28px}
+header img{width:110px;height:110px;border-radius:50%;border:2px solid var(--cyan);box-shadow:0 0 32px rgba(0,229,255,.35)}
+h1{font-size:2.4rem;letter-spacing:1px;margin-top:16px}
+h1 span{color:var(--cyan)}
+.tag{color:var(--muted);margin-top:6px}
+.badges{margin-top:16px;display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.badge{border:1px solid var(--border);background:var(--card);border-radius:999px;padding:4px 14px;font-size:.85rem;color:var(--muted)}
+.badge b{color:var(--green)}
+h2{margin:34px 0 12px;font-size:1.25rem;color:var(--cyan)}
+.card{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:16px 18px;margin-bottom:12px}
+.card h3{font-size:1rem}
+.method{display:inline-block;background:rgba(46,230,107,.15);color:var(--green);font-weight:700;font-size:.75rem;border-radius:6px;padding:2px 8px;margin-right:8px}
+code{font-family:ui-monospace,Consolas,monospace;font-size:.9rem;color:#bfe9ff;word-break:break-all}
+.desc{color:var(--muted);font-size:.92rem;margin:6px 0 10px}
+a.try{display:inline-block;background:var(--cyan);color:#02141a;font-weight:700;text-decoration:none;border-radius:8px;padding:6px 16px;font-size:.88rem}
+a.try:hover{background:#5ceeff}
+pre{background:#05080f;border:1px solid var(--border);border-radius:12px;padding:16px;overflow:auto;font-size:.85rem;color:#bfe9ff}
+footer{text-align:center;color:var(--muted);margin-top:44px;font-size:.9rem}
+footer a{color:var(--cyan);text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<img src="https://cdn.jsdelivr.net/gh/darktechzone2-cyber/dark-zone-md-pair@main/dtz-official-logo.jpg" alt="Dark Tech Zone logo">
+<h1>DTZ <span>API</span></h1>
+<p class="tag">Free public REST API by <b>Dark Tech Zone</b> — Learn. Build. Secure.</p>
+<div class="badges"><span class="badge"><b>100% Free</b></span><span class="badge">No API Key</span><span class="badge">No Signup</span><span class="badge">JSON Response</span><span class="badge">CORS Open</span></div>
+</header>
+
+<h2>Response Format</h2>
+<pre>{ "status": true, "creator": "Dark Tech Zone", "result": ... }</pre>
+
+<h2>AI</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/ai/chat?q=hello</code></h3>
+<p class="desc">Chat with Dark Tech Zone AI. Parameter: <code>q</code> (your question).</p>
+<a class="try" href="/api/ai/chat?q=Hello!%20Who%20are%20you?" target="_blank">Try it</a></div>
+
+<h2>Temp Mail</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/tempmail/new</code></h3>
+<p class="desc">Create a free temporary email address. Save the returned token.</p>
+<a class="try" href="/api/tempmail/new" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/tempmail/inbox?token=YOUR_TOKEN</code></h3>
+<p class="desc">Check inbox messages for your temp mail token.</p></div>
+
+<h2>Search</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/search/youtube?q=pakistan</code></h3>
+<p class="desc">Search YouTube videos — title, channel, duration, views, thumbnail, link.</p>
+<a class="try" href="/api/search/youtube?q=dark%20tech%20zone" target="_blank">Try it</a></div>
+
+<h2>Tools</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/tools/translate?text=hello&amp;to=ur</code></h3>
+<p class="desc">Translate text to any language code (ur, en, ar, hi...). Optional <code>from</code>.</p>
+<a class="try" href="/api/tools/translate?text=Welcome%20to%20Dark%20Tech%20Zone&amp;to=ur" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/tools/screenshot?url=https://example.com</code></h3>
+<p class="desc">Get a screenshot image URL of any website.</p>
+<a class="try" href="/api/tools/screenshot?url=https://darktechzon.site" target="_blank">Try it</a></div>
+
+<h2>Info</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/info/country?name=pakistan</code></h3>
+<p class="desc">Country information — capital, population, languages, currencies, flag.</p>
+<a class="try" href="/api/info/country?name=pakistan" target="_blank">Try it</a></div>
+
+<h2>Random</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/random/quote</code></h3>
+<p class="desc">Random motivational quote with author.</p>
+<a class="try" href="/api/random/quote" target="_blank">Try it</a></div>
+<div class="card"><h3><span class="method">GET</span><code>/api/random/cat</code></h3>
+<p class="desc">Random cat image.</p>
+<a class="try" href="/api/random/cat" target="_blank">Try it</a></div>
+
+<h2>System</h2>
+<div class="card"><h3><span class="method">GET</span><code>/api/health</code></h3>
+<p class="desc">API status check.</p>
+<a class="try" href="/api/health" target="_blank">Try it</a></div>
+
+<footer>
+<p>DTZ API v1.0.0 — Built by <a href="https://darktechzon.site">Dark Tech Zone</a> · <a href="https://t.me/DarkTechZone2">Telegram</a></p>
+<p>Free for everyone. Please do not abuse the service.</p>
+</footer>
+</div>
+</body>
+</html>
