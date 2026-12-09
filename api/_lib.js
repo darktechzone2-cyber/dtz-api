@@ -26,4 +26,7 @@ async function dtzChat(q) {
   if (!out && r.ok) { try { const j = JSON.parse(text); out = j.result || j.reply || ""; } catch (e) {} }
   return out.trim();
 }
-module.exports = { send, fail, dtzChat, CREATOR };
+function esc(s){return String(s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;");}
+function sendSvg(res, svg){res.setHeader("Access-Control-Allow-Origin","*");res.setHeader("Content-Type","image/svg+xml; charset=utf-8");res.status(200).send(svg);}
+async function getJson(url, opts){const r=await fetch(url,Object.assign({headers:{"User-Agent":"Mozilla/5.0 DTZ-API"}},opts||{}));if(!r.ok)throw new Error("upstream "+r.status);return r.json();}
+module.exports = { send, fail, dtzChat, CREATOR, esc, sendSvg, getJson };
